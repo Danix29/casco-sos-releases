@@ -1,0 +1,17 @@
+# Dependencias de las herramientas
+node_modules/
+
+# Claves: ninguna privada entra en el repositorio. Solo se admite la pública de firma OTA.
+*.pem
+*.key
+*.der
+*.p8
+*.p12
+*.jks
+*.keystore
+!tools/clave-publica-ota.pem
+
+# Material de trabajo de una publicación (el APK y la ficha van en Releases)
+*.apk
+version*.json
+firmada/

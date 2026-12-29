@@ -1,0 +1,12 @@
+{
+  "name": "casco-sos-ota-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Firma y verificación de las publicaciones OTA de Casco SOS con SLH-DSA-SHA2-128s (FIPS 205)",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20.19.0" },
+  "bin": { "sign-release": "sign-release.mjs", "verify-release": "verify-release.mjs" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "dependencies": { "@noble/post-quantum": "0.8.1" }
+}
